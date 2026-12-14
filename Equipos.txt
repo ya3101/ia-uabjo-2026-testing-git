@@ -336,3 +336,69 @@ Probar funcionalidad: Probaremos en tres niveles: unitario (pruebas automatizada
 3.- Alcance y entregables Version minima viable (MVP): El MVP consiste en un rover funcional que se mueve de forma autónoma, enviando imágenes desde su cámara al servidor, recibiendo detecciones de objetos (al menos 2-3 clases: por ejemplo, "persona", "obstáculo" y "señal de alto"), y ejecutando maniobras básicas: detenerse ante un obstáculo y girar cuando detecta un objeto a un lado. No incluye aprendizaje incremental en esta fase. Entregables al final: Código fuente del backend (API + scripts de entrenamiento) en GitHub. Código del firmware del ESP32-S3-CAM. Documentación técnica (README + TRS). Video demostrativo del rover navegando de forma autónoma. Presentación con arquitectura y resultados El rover detecta correctamente al menos el 65% de los objetos en un circuito de prueba controlado. El tiempo de respuesta (captura → detección → comando a motores) es menor a 8 segundos. La API responde correctamente en el 80% de las solicitudes durante las pruebas
 
 Entregables opcionales (si sobra tiempo) Aprendizaje incremental funcional: poder añadir nuevas clases desde el cliente web y reentrenar el modelo. Cliente móvil (React Native) para monitorear el rover en tiempo real. Panel de visualización con las detecciones superpuestas en video. Integración de sensor ultrasónico para refuerzo de seguridad a corta distancia. Exportación de datasets para que otros equipos reutilicen los datos etiquetados.
+
+
+
+Proyecto Docto-vital – Distribución de responsabilidades
+Integrante 1 – Ángel Yael Domínguez Rodríguez
+Responsabilidades dentro del equipo:
+
+Encargado del desarrollo, programación e integración del sistema Docto-vital, implementando los módulos principales para la gestión de información médica y la incorporación de inteligencia artificial como herramienta de apoyo al personal médico.
+
+Herramientas, lenguajes de programación y módulos de los que se hará cargo:
+
+PHP: desarrollo de la lógica y funcionalidades del sistema.
+
+HTML, CSS y JavaScript: diseño y funcionamiento de la interfaz.
+
+MySQL: administración y consultas de la base de datos.
+
+XAMPP: entorno de desarrollo y pruebas.
+
+Python: desarrollo y pruebas del modelo de inteligencia artificial.
+
+Ollama: integración del asistente conversacional local.
+
+Desarrollo del asistente virtual médico.
+
+Integración del modelo experimental de predicción de diabetes.
+
+Módulo de seguimiento clínico.
+
+Módulo de estudios de laboratorio.
+
+Módulo de medicamentos y alertas.
+
+Integración y preparación del código fuente para GitHub.
+
+Integrante 2 – Monserrat Ramos Ramírez (Monse)
+Responsabilidades dentro del equipo:
+
+Apoyo en el desarrollo, revisión y validación del funcionamiento del sistema Docto-vital, participando en las pruebas de los diferentes módulos y verificando que las funcionalidades relacionadas con la gestión de pacientes y consultas médicas trabajen correctamente.
+
+Herramientas, lenguajes de programación y módulos de los que se hará cargo:
+
+PHP: apoyo en la revisión y modificación de funcionalidades.
+
+MySQL: revisión y validación de los registros almacenados.
+
+XAMPP: ejecución y pruebas del sistema local.
+
+HTML y CSS: apoyo en la revisión de interfaces.
+
+Módulo de registro de pacientes.
+
+Módulo de expedientes clínicos.
+
+Módulo de consultas médicas.
+
+Módulo de historial de consultas.
+
+Pruebas funcionales del sistema.
+
+Identificación de errores y propuestas de mejora.
+
+Apoyo en la documentación del proyecto.
+
+3. Trabajo colaborativo
+Ambos integrantes participan en la construcción y validación del proyecto Docto-vital, cuyo objetivo es desarrollar un sistema de gestión médica que permita administrar expedientes clínicos, consultas, estudios de laboratorio, medicamentos y seguimiento de pacientes, incorporando inteligencia artificial como herramienta experimental de apoyo para la identificación de posibles riesgos relacionados con la diabetes.
